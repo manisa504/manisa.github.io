@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manisha Shah | AI Program and Product Lead</title>
-<meta name="description" content="Manisha Shah is a Senior Data Scientist at GE Aerospace who leads AI programs from idea to governed production, and builds and tests Microsoft Copilot agents.">
+<title>Manisha Shah | Microsoft Copilot Agent Builder and AI Program Lead</title>
+<meta name="description" content="Manisha Shah builds and tests Microsoft Copilot agents in Copilot Studio, and leads AI programs from idea to governed production.">
 <link rel="canonical" href="https://manisa504.github.io/manisa.github.io/">
 <meta name="theme-color" content="#0c0e12">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Manisha Shah | AI Program and Product Lead">
-<meta property="og:description" content="I lead AI programs from idea to governed production. Senior Data Scientist at GE Aerospace, and builder of Microsoft Copilot agents tested before release.">
+<meta property="og:title" content="Manisha Shah | Microsoft Copilot Agent Builder and AI Program Lead">
+<meta property="og:description" content="I build Microsoft Copilot agents that people at work can trust, and I test each one before release.">
 <meta property="og:url" content="https://manisa504.github.io/manisa.github.io/">
 <meta property="og:image" content="https://manisa504.github.io/manisa.github.io/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Abstract flight paths over a navy and blue gradient">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Manisha Shah | AI Program and Product Lead">
-<meta name="twitter:description" content="I lead AI programs from idea to governed production.">
+<meta name="twitter:title" content="Manisha Shah | Microsoft Copilot Agent Builder and AI Program Lead">
+<meta name="twitter:description" content="I build Microsoft Copilot agents that people at work can trust.">
 <meta name="twitter:image" content="https://manisa504.github.io/manisa.github.io/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="Abstract flight paths over a navy and blue gradient">
 
@@ -200,6 +200,21 @@ details.more summary::before{content:"+";display:inline-block;width:18px;color:v
 details.more[open] summary::before{content:"–"}
 details.more p{margin:14px 0 0;max-width:80ch;color:var(--on-dark-2);font-size:.95rem}
 .stack{font:400 .78rem/1.7 var(--mono);color:var(--on-dark-3)}
+
+/* Screenshot galleries */
+.gallery{display:grid;gap:14px}
+.gallery>a.frame img,.gallery .sub a.frame img{aspect-ratio:auto;object-fit:cover;object-position:top left}
+.gallery .sub{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gallery .sub.po{grid-template-columns:2fr 1fr}
+.gallery .sub:not(.po) a:only-child{grid-column:1/-1}
+.frame.sm .frame-bar{height:26px}.frame.sm .frame-bar i{width:7px;height:7px}
+.frame.sm img{height:230px;width:100%}
+.gallery .sub:not(.po) .frame.sm img{height:auto}
+a.frame{display:block;color:inherit;text-decoration:none}
+a.frame:hover{border-color:rgba(138,164,192,.45)}
+.gallery figcaption{margin-top:0}
+.copilot-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(72px,8vw,120px);padding:32px 36px;border:1px solid var(--line-dark);border-radius:14px;background:linear-gradient(120deg,rgba(138,164,192,.1),transparent 60%)}
+.copilot-cta p{margin:0;font:400 clamp(1.4rem,1.1rem + 1vw,2rem)/1.2 var(--serif)}
 
 /* More work index */
 .index-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:clamp(110px,12vw,170px) 0 28px}
@@ -390,8 +405,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
     <a class="brand" href="#top">Manisha Shah</a>
     <nav aria-label="Main">
       <ul>
-        <li class="opt"><a href="#impact">Impact</a></li>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#copilot">Copilot</a></li>
+        <li class="opt"><a href="#projects">Projects</a></li>
         <li class="opt"><a href="#systems">Systems</a></li>
         <li><a href="#career">Career</a></li>
         <li class="opt"><a href="#principles">Principles</a></li>
@@ -427,19 +442,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
   </svg>
   <div class="wrap">
     <div class="hero-copy">
-      <p class="label"><i></i>Senior Data Scientist &middot; GE Aerospace</p>
+      <p class="label"><i></i>Microsoft Copilot Studio &middot; Agent builder</p>
       <h1 id="hero-title">
         <span class="name">Manisha Shah</span>
-        <span class="statement">I lead AI programs from idea to <em>governed</em> production.</span>
+        <span class="statement">I build Copilot agents that people at work can <em>trust</em>.</span>
       </h1>
-      <p class="roles"><span>AI Program and Product Lead</span><span>Senior Data Scientist</span><span>Microsoft Copilot Agent Builder</span></p>
+      <p class="roles"><span>Microsoft Copilot Agent Builder</span><span>AI Program and Product Lead</span><span>Senior Data Scientist</span></p>
       <ul class="facts">
+        <li>I build Microsoft Copilot agents and apps with Copilot Studio, Dataverse, and Power Automate, and I test each one before release.</li>
+        <li>I lead AI programs from idea to governed production, on scope, schedule, and budget, with a named owner for every agent.</li>
         <li>At GE Aerospace, I deliver AI and analytics products for flight operations customers.</li>
-        <li>I build Microsoft Copilot agents, and I test each one before release.</li>
-        <li>I keep AI work on scope, schedule, and budget, and I give every agent a named owner.</li>
       </ul>
       <div class="actions">
-        <a class="btn btn-solid" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        <a class="btn btn-solid" href="#copilot">See my Copilot work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
         <a class="btn btn-line" href="https://drive.google.com/file/d/1CUbkMiqCVjvcPoctjUnKQUX8GVLM96-S/view?usp=sharing" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </div>
@@ -449,9 +464,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       <figcaption><span class="label">Manisha Shah</span><span class="label">Portland, OR</span></figcaption>
     </figure>
     <div class="hero-foot">
+      <div><b>Builds</b>Copilot Studio agents and Copilot apps</div>
+      <div><b>Platform</b>Copilot Studio, Dataverse, Power Automate, Teams</div>
       <div><b>Now</b>Senior Data Scientist, GE Aerospace</div>
-      <div><b>Industry</b>Aviation and flight operations</div>
-      <div><b>Builds</b>Microsoft Copilot agents, tested before release</div>
     </div>
   </div>
 </section>
@@ -465,30 +480,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       <p class="lede">Every number comes from a project I built on public or synthetic data, with a live page or code you can open.</p>
     </div>
     <div class="metrics reveal">
+      <div class="metric"><div class="num">3</div><p>problems caught by a ten question evaluation before release</p><span class="label">Copilot &middot; IT Help Desk Agent</span></div>
+      <div class="metric"><div class="num">17</div><p>calculation checks that run every time the app loads</p><span class="label">Copilot &middot; Northstar Manufacturing Intelligence</span></div>
+      <div class="metric"><div class="num">810</div><p>shift records behind OEE, downtime, defect, and cost views</p><span class="label">Copilot &middot; Northstar Manufacturing Intelligence</span></div>
       <div class="metric"><div class="num">24<sup>/24</sup></div><p>live acceptance checks passed on AWS</p><span class="label">BatteryMind</span></div>
-      <div class="metric"><div class="num">3</div><p>problems caught by a ten question evaluation before release</p><span class="label">IT Help Desk Agent</span></div>
-      <div class="metric"><div class="num">17</div><p>calculation checks that run every time the app loads</p><span class="label">Northstar Manufacturing Intelligence</span></div>
       <div class="metric"><div class="num">811K</div><p>wafer maps audited, with 114,858 duplicate rows found</p><span class="label">WaferGuard AI</span></div>
       <div class="metric"><div class="num">2,167</div><p>battery discharge cycles analyzed from NASA aging data</p><span class="label">BatteryMind</span></div>
-      <div class="metric"><div class="num">810</div><p>shift records behind OEE, downtime, defect, and cost views</p><span class="label">Northstar Manufacturing Intelligence</span></div>
     </div>
   </div>
 </section>
 
-<!-- WORK -->
-<section id="work" aria-labelledby="work-title">
+<!-- COPILOT -->
+<section id="copilot" aria-labelledby="copilot-title">
   <div class="wrap">
     <div class="sec-top reveal">
-      <p class="label">02 &mdash; Selected work</p>
-      <h2 class="display" id="work-title">Case studies, from idea to <em>tested</em> release.</h2>
-      <p class="lede">Microsoft Copilot projects and AI systems I built and deployed on AWS. Each one uses synthetic or public data.</p>
+      <p class="label">02 &mdash; Microsoft Copilot</p>
+      <h2 class="display" id="copilot-title">Copilot agents, built and <em>tested</em> before release.</h2>
+      <p class="lede">A Copilot Studio agent, an agent I evaluated before release, and a Copilot app. Each one shows how I scope an agent, build it, and test it before anyone relies on it. All three use synthetic or public data.</p>
     </div>
-
     <div class="cases">
-
-
       <!-- 02 ProjectOps -->
-      <article class="case flip" id="case-projectops">
+      <article class="case" id="case-projectops">
         <div class="case-head reveal">
           <div class="case-index"><span class="n">01</span><span class="label">Microsoft Copilot Studio &middot; For project managers</span></div>
           <h3>ProjectOps Copilot</h3>
@@ -499,9 +511,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
             <a href="https://github.com/manisa504/ProjectOps-Copilot" target="_blank" rel="noopener">Details and code<span class="vh"> for ProjectOps Copilot</span> <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
           </div>
         </div>
-        <figure class="case-media reveal">
-          <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>manisa504.github.io/ProjectOps-Copilot</span></div><img src="assets/shots/copilot-portfolio.webp" alt="Screenshot of the Copilot portfolio page showing the ProjectOps Copilot answer table with project status" width="1440" height="900" loading="lazy" decoding="async"></div>
-          <figcaption><span class="label">Screenshot</span><span class="label">Copilot portfolio</span></figcaption>
+        <figure class="case-media gallery reveal">
+          <a class="frame" href="assets/shots/copilot/po-tools.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Copilot Studio &middot; ProjectOps Copilot</span></div><img src="assets/shots/copilot/po-tools.webp" alt="Copilot Studio build screen showing the agent instructions and the GetProjectRiskSummary tool" width="1800" height="898" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a>
+          <div class="sub po"><a class="frame sm" href="assets/shots/copilot/po-chat.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Agent answer</span></div><img src="assets/shots/copilot/po-chat.webp" alt="Agent answer with a table of projects, budgets, and status" width="1065" height="636" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a><a class="frame sm" href="assets/shots/copilot/po-flow.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Power Automate</span></div><img src="assets/shots/copilot/po-flow.webp" alt="Power Automate flow after a successful run" width="440" height="795" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a></div>
+          <figcaption><span class="label">Screenshots</span><span class="label">Build &middot; Answer &middot; Flow</span></figcaption>
         </figure>
         <div class="case-body reveal">
           <div><h4>Problem</h4><p>Project managers need status and risk answers they can trust, drawn from one set of records.</p></div>
@@ -521,9 +534,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       </article>
 
       <!-- 03 Help desk -->
-      <article class="case" id="case-helpdesk">
+      <article class="case flip" id="case-helpdesk">
         <div class="case-head reveal">
-          <div class="case-index"><span class="n">02</span><span class="label">Microsoft 365 agent &middot; IT Help Desk Agent</span></div>
+          <div class="case-index"><span class="n">02</span><span class="label">Microsoft 365 Copilot agent builder &middot; IT Help Desk Agent</span></div>
           <h3>How I test an agent before release</h3>
           <span class="status">Ten question evaluation</span>
           <p class="case-lede">Employees get IT answers inside Teams, and every answer traces back to approved company policy.</p>
@@ -531,9 +544,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
             <a class="primary" href="https://manisa504.github.io/ProjectOps-Copilot/watch/helpdesk/" target="_blank" rel="noopener">Watch demo<span class="vh"> of the IT Help Desk Agent</span></a>
           </div>
         </div>
-        <figure class="case-media reveal">
-          <div class="frame photo"><img src="assets/projects/helpdesk.jpg" alt="A headset beside a policy handbook with a seal on its cover" width="1376" height="768" loading="lazy" decoding="async"></div>
-          <figcaption><span class="label">Illustration</span><span class="label">Microsoft 365 agent builder &middot; Teams</span></figcaption>
+        <figure class="case-media gallery reveal">
+          <a class="frame" href="assets/shots/copilot/ga-build.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Microsoft 365 agent builder</span></div><img src="assets/shots/copilot/ga-build.webp" alt="Agent builder showing instructions, channels, tools, and knowledge" width="1800" height="954" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a>
+          <div class="sub"><a class="frame sm" href="assets/shots/copilot/ga-eval.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Evaluation results</span></div><img src="assets/shots/copilot/ga-eval.webp" alt="Evaluation results with pass and fail grades for each question" width="1400" height="735" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a></div>
+          <figcaption><span class="label">Screenshots</span><span class="label">Agent setup &middot; Evaluation</span></figcaption>
         </figure>
         <div class="case-body reveal">
           <div><h4>Setup</h4><p>A Microsoft 365 agent published in Teams answers employee IT and policy questions from a handbook knowledge source, using public GitLab handbook content.</p></div>
@@ -552,10 +566,60 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
         </div>
       </article>
 
-      <!-- 04 BatteryMind -->
-      <article class="case flip" id="case-batterymind">
+      <!-- Northstar -->
+      <article class="case" id="case-northstar">
         <div class="case-head reveal">
-          <div class="case-index"><span class="n">03</span><span class="label">AWS &middot; Amazon Bedrock &middot; Reliability engineering</span></div>
+          <div class="case-index"><span class="n">03</span><span class="label">Microsoft Copilot App Builder &middot; For plant managers</span></div>
+          <h3>Northstar Manufacturing Intelligence</h3>
+          <span class="status">17 calculation checks on every load</span>
+          <p class="case-lede">Plant managers see where output is lost and test the payoff of fixing downtime or defects before they commit budget.</p>
+          <div class="case-links">
+            <a class="primary" href="https://manisa504.github.io/ProjectOps-Copilot/watch/northstar/" target="_blank" rel="noopener">Watch demo<span class="vh"> of Northstar Manufacturing Intelligence</span></a>
+            <a href="https://manisa504.github.io/ProjectOps-Copilot/" target="_blank" rel="noopener">Copilot portfolio <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+          </div>
+        </div>
+        <figure class="case-media gallery reveal">
+          <a class="frame" href="assets/shots/copilot/ns-command.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Copilot App Builder &middot; Command center</span></div><img src="assets/shots/copilot/ns-command.webp" alt="Northstar command center with KPIs and a weekly output chart" width="1800" height="1018" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a>
+          <div class="sub"><a class="frame sm" href="assets/shots/copilot/ns-scenarios.webp" target="_blank" rel="noopener"><div class="frame-bar"><i></i><i></i><i></i><span>Scenarios</span></div><img src="assets/shots/copilot/ns-scenarios.webp" alt="Baseline, optimized, and high performance scenarios side by side" width="1400" height="770" loading="lazy" decoding="async"><span class="vh"> (opens full size)</span></a></div>
+          <figcaption><span class="label">Screenshots</span><span class="label">Command center &middot; Scenarios</span></figcaption>
+        </figure>
+        <div class="case-body reveal">
+          <div><h4>Data</h4><p>90 days of shift data across three production lines, from 810 synthetic shift records.</p></div>
+          <div><h4>What I built</h4><p>A Copilot App Builder app shows OEE, downtime, defects, and cost across three production lines. It has four what if calculators, side by side improvement scenarios, and on demand management reports.</p></div>
+          <div><h4>Controls</h4><p class="big">17 calculation checks.</p><p>They run every time the app loads, so the numbers are verified before anyone reads them.</p></div>
+        </div>
+        <div class="flow reveal">
+          <span class="label">System</span>
+          <ol>
+            <li><b>Shift records</b>810 records, 90 days, three lines</li>
+            <li class="key"><b>Calculation checks</b>17 checks on every load</li>
+            <li><b>Command center</b>OEE, downtime, defects, cost</li>
+            <li><b>What if calculators</b>Four calculators</li>
+            <li><b>Scenarios and reports</b>Side by side, on demand</li>
+          </ol>
+        </div>
+      </article>
+    </div>
+    <div class="copilot-cta reveal">
+      <p>Videos, build notes, and test results for all three projects.</p>
+      <a class="btn btn-solid" href="https://manisa504.github.io/ProjectOps-Copilot/" target="_blank" rel="noopener">See the full Copilot portfolio <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="dark-2" id="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="sec-top reveal">
+      <p class="label">03 &mdash; AI and cloud projects</p>
+      <h2 class="display" id="projects-title">AI systems with live pages and <em>code</em>.</h2>
+      <p class="lede">Agents, retrieval, and model release decisions I built and deployed on AWS, using public data.</p>
+    </div>
+    <div class="cases">
+      <!-- 04 BatteryMind -->
+      <article class="case" id="case-batterymind">
+        <div class="case-head reveal">
+          <div class="case-index"><span class="n">04</span><span class="label">AWS &middot; Amazon Bedrock &middot; Reliability engineering</span></div>
           <h3>BatteryMind</h3>
           <span class="status">Passed 24 of 24 live acceptance checks on AWS</span>
           <p class="case-lede">Battery engineers see how much life a cell has left and get a clear call to keep testing, review, or retire it.</p>
@@ -588,9 +652,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       </article>
 
       <!-- 05 WaferGuard -->
-      <article class="case" id="case-waferguard">
+      <article class="case flip" id="case-waferguard">
         <div class="case-head reveal">
-          <div class="case-index"><span class="n">04</span><span class="label">Release decision &middot; Semiconductor quality</span></div>
+          <div class="case-index"><span class="n">05</span><span class="label">Release decision &middot; Semiconductor quality</span></div>
           <h3>WaferGuard AI</h3>
           <span class="status warn">Held from release</span>
           <p class="case-lede">Shows how to decide when an AI model is not ready to release in semiconductor quality inspection.</p>
@@ -623,9 +687,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       </article>
 
       <!-- 06 ReAct -->
-      <article class="case flip" id="case-react">
+      <article class="case" id="case-react">
         <div class="case-head reveal">
-          <div class="case-index"><span class="n">05</span><span class="label">Agents on AWS &middot; Amazon Bedrock</span></div>
+          <div class="case-index"><span class="n">06</span><span class="label">Agents on AWS &middot; Amazon Bedrock</span></div>
           <h3>ReAct Agent Workbench</h3>
           <span class="status">Deployed agent with full step record</span>
           <p class="case-lede">Shows how an AI agent can use tools safely, with limits, sign in, and a record of every step.</p>
@@ -658,24 +722,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       </article>
     </div>
 
-    <!-- More work -->
     <div class="index-head reveal">
       <h3>More work</h3>
-      <p class="label">05 projects</p>
+      <p class="label">04 projects</p>
     </div>
     <ul class="index reveal">
-      <li>
-        <div class="row">
-          <span class="n">06</span>
-          <h4>Northstar Manufacturing Intelligence<small>Copilot App Builder &middot; For plant managers</small></h4>
-          <p>Plant managers see where output is lost and test the payoff of fixing downtime or defects before they commit budget.</p>
-          <div class="thumb"><img src="assets/projects/northstar.jpg" alt="" width="1376" height="768" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="row-detail"><div>
-          <div class="row-links"><a href="https://manisa504.github.io/ProjectOps-Copilot/watch/northstar/" target="_blank" rel="noopener">Watch demo<span class="vh"> of Northstar Manufacturing Intelligence</span></a></div>
-          <details class="more"><summary>How it works</summary><p>A Copilot App Builder app shows OEE, downtime, defects, and cost across three production lines using 90 days of shift data. It has four what if calculators, side by side improvement scenarios, on demand management reports, and 17 calculation checks that run every time the app loads.</p><p class="stack">Built with Microsoft Copilot App Builder. Synthetic data, 810 shift records.</p></details>
-        </div></div>
-      </li>
       <li>
         <div class="row">
           <span class="n">07</span>
@@ -725,15 +776,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
         </div></div>
       </li>
     </ul>
-    <p class="portfolio-link reveal"><a class="btn btn-line" href="https://manisa504.github.io/ProjectOps-Copilot/" target="_blank" rel="noopener">See the full Copilot portfolio <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></p>
   </div>
 </section>
 
 <!-- SYSTEMS -->
-<section class="dark-2" id="systems" aria-labelledby="systems-title">
+<section id="systems" aria-labelledby="systems-title">
   <div class="wrap">
     <div class="sec-top reveal">
-      <p class="label">03 &mdash; Systems</p>
+      <p class="label">04 &mdash; Systems</p>
       <h2 class="display" id="systems-title">How the pieces of an AI system <em>fit</em>.</h2>
       <p class="lede">The layers I design for in every AI program. Select a layer to see the tools I use and where it appears in my work.</p>
     </div>
@@ -758,7 +808,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
 <section class="light" id="career" aria-labelledby="career-title">
   <div class="wrap">
     <div class="sec-top reveal">
-      <p class="label">04 &mdash; Career</p>
+      <p class="label">05 &mdash; Career</p>
       <h2 class="display" id="career-title">Where I have <em>delivered</em> AI.</h2>
       <p class="lede">From analytics at Intel to owning end to end delivery of AI products for flight operations customers at GE Aerospace.</p>
     </div>
@@ -805,10 +855,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
 </section>
 
 <!-- PRINCIPLES -->
-<section id="principles" aria-labelledby="principles-title">
+<section class="dark-2" id="principles" aria-labelledby="principles-title">
   <div class="wrap">
     <div class="sec-top reveal">
-      <p class="label">05 &mdash; Leadership and governance</p>
+      <p class="label">06 &mdash; Leadership and governance</p>
       <h2 class="display" id="principles-title">Four rules I apply to every <em>AI program</em>.</h2>
       <p class="lede">AI only earns trust when someone owns it, tests it, and reports on it in plain terms.</p>
     </div>
@@ -825,7 +875,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
 <section class="light" id="skills" aria-labelledby="skills-title">
   <div class="wrap">
     <div class="sec-top reveal">
-      <p class="label">06 &mdash; Capabilities</p>
+      <p class="label">07 &mdash; Capabilities</p>
       <h2 class="display" id="skills-title">What I work with.</h2>
     </div>
     <div class="caps reveal">
@@ -842,7 +892,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
 <!-- CONTACT -->
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <p class="label reveal">07 &mdash; Contact</p>
+    <p class="label reveal">08 &mdash; Contact</p>
     <h2 class="display reveal" id="contact-title">Write to me about AI programs or a <em>Copilot rollout</em>.</h2>
     <div class="contact-grid reveal">
       <a href="mailto:Manisa.doc@gmail.com"><span class="label">Email <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></span><span class="v">Manisa.doc@gmail.com</span></a>
@@ -881,33 +931,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:22p
       tools: ['Dataverse', 'SQL', 'Python', 'pandas', 'Power Automate'],
       used: [['BatteryMind', '#case-batterymind', 'real NASA battery aging data, about 2.1 million samples'],
              ['WaferGuard AI', '#case-waferguard', 'audit measured 114,858 duplicate rows and 14 conflicting label groups'],
-             ['ProjectOps Copilot', '#case-projectops', 'a flow checks every activity links to the right project']] },
+             ['ProjectOps Copilot', '#case-projectops', 'a flow checks every activity links to the right project'],
+             ['Northstar Manufacturing Intelligence', '#case-northstar', '810 shift records across three production lines']] },
     retrieval: { t: 'Retrieval', d: 'Search that finds the right passage and keeps the source attached to the answer.',
       tools: ['Vector search', 'FAISS', 'Qdrant', 'BM25', 'pgvector', 'Titan embeddings'],
-      used: [['AI Research Assistant', '#work', 'page referenced evidence from uploaded PDFs'],
-             ['Aviation LLM Assistant', '#work', 'Qdrant vector search with BM25 reranking'],
+      used: [['AI Research Assistant', '#projects', 'page referenced evidence from uploaded PDFs'],
+             ['Aviation LLM Assistant', '#projects', 'Qdrant vector search with BM25 reranking'],
              ['BatteryMind', '#case-batterymind', 'remembers earlier assessments for each user']] },
     model: { t: 'Model and agent', d: 'The prediction or reasoning step, and the tools an agent is allowed to call.',
       tools: ['XGBoost', 'LightGBM', 'ONNX', 'Amazon Bedrock', 'Copilot Studio', 'LangGraph', 'Agent tool calling'],
-      used: [['TripDesk', '#work', 'a LangGraph agent hands data extraction to a smaller sub agent'],
+      used: [['TripDesk', '#projects', 'a LangGraph agent hands data extraction to a smaller sub agent'],
              ['ReAct Agent Workbench', '#case-react', 'searches curated notes and runs calculations'],
              ['ProjectOps Copilot', '#case-projectops', 'calls a risk summary workflow as a tool']] },
     guardrails: { t: 'Guardrails', d: 'Limits enforced in code, so the system cannot invent results or run without bounds.',
       tools: ['Step and time limits', 'Tool call validation', 'Citation checks', 'Rules engines'],
       used: [['ReAct Agent Workbench', '#case-react', 'limits steps and time, validates every tool call'],
-             ['AI Research Assistant', '#work', 'checks every cited quote against the source'],
-             ['TripDesk', '#work', 'returns an explicit error instead of inventing a result'],
+             ['AI Research Assistant', '#projects', 'checks every cited quote against the source'],
+             ['TripDesk', '#projects', 'returns an explicit error instead of inventing a result'],
              ['BatteryMind', '#case-batterymind', 'a rules engine makes each engineering call']] },
     evaluation: { t: 'Evaluation', d: 'A written test the system has to pass before anyone relies on it.',
       tools: ['Acceptance criteria', 'Release readiness', 'LLM judge evaluation', 'ROUGE and BLEU'],
       used: [['IT Help Desk Agent', '#case-helpdesk', 'ten question evaluation found three problems'],
-             ['Aviation LLM Assistant', '#work', 'LLM judge plus ROUGE and BLEU scoring'],
+             ['Northstar Manufacturing Intelligence', '#case-northstar', '17 calculation checks on every load'],
              ['BatteryMind', '#case-batterymind', '24 of 24 live acceptance checks'],
              ['WaferGuard AI', '#case-waferguard', 'held from release after failing qualification']] },
     delivery: { t: 'Delivery', d: 'Where people actually use the result, inside the tools they already work in.',
       tools: ['AWS', 'Lambda', 'ECS Fargate', 'DynamoDB', 'CDK', 'Microsoft Teams', 'Tableau', 'Power BI'],
       used: [['ReAct Agent Workbench', '#case-react', 'deployed on AWS with Cognito sign in'],
              ['IT Help Desk Agent', '#case-helpdesk', 'published in Teams'],
+             ['Northstar Manufacturing Intelligence', '#case-northstar', 'a Copilot App Builder app with on demand reports'],
              ['BatteryMind', '#case-batterymind', 'deployed and tested on AWS']] },
     governance: { t: 'Governance', d: 'The rules that sit across every layer, from build through retirement.',
       tools: ['Named owner', 'Release test', 'Scale or stop review', 'Scope, schedule, and budget reporting', 'Azure DevOps'],
